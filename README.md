@@ -105,7 +105,6 @@ class Riverfount:
 |---|---|---|
 | 💡 | [**illumedesign**](https://github.com/illumedesign) | Mantainer |
 | 🍃 | [**mongo-bakery**](https://github.com/mongo-bakery) | Mantainer |
-| 🫘 | [**BeanieODM**](https://github.com/BeanieODM) | Contributor |
 | 🫙 | [**cumbucadev**](https://github.com/cumbucadev) | Member |
 
 
